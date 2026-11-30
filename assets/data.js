@@ -1,8 +1,8 @@
 window.PORTAL_DATA = {
   "META": {
     "schemaVersion": 2,
-    "release": "v41.59",
-    "updated": "2026-11-24",
+    "release": "v41.60",
+    "updated": "2026-11-30",
     "externalLinksVerifiedAt": null
   },
   "PALETTES": {
@@ -172,7 +172,8 @@ window.PORTAL_DATA = {
     "ELDRITCH-404": "JavaScript / HTML / CSS / Canvas 2D",
     "ECHO-404": "Python / SQLite / JavaScript / HTML / CSS",
     "ASHEN-PILGRIMAGE": "JavaScript / HTML / CSS / Canvas",
-    "INNSMOUTH-404": "JavaScript / HTML / CSS / Canvas 2D / WebGL"
+    "INNSMOUTH-404": "JavaScript / HTML / CSS / Canvas 2D / WebGL",
+    "Dungeon-Deep": "JavaScript / HTML / WebGL / Three.js"
   },
   "APPS": [
     {
@@ -2110,6 +2111,24 @@ window.PORTAL_DATA = {
       "platform": "webgl",
       "delivery": "web-app",
       "added": "2026-11-24"
+    },
+    {
+      "name": "Dungeon-Deep",
+      "short": "RPG de exploración de mazmorras en fantasía oscura: 12 reinos, criaturas, combate, tesoros y múltiples finales.",
+      "description": "Dungeon Deep 6.0 — Web Edition RC1 es un RPG de mazmorras para navegador con una campaña clásica de 12 reinos, 32 criaturas y jefes, 19 armas, economía, combate, efectos de audio, guardado v7 y cuatro finales. Incluye motor WebGL clásico y una variante experimental con Three.js. Esta edición Web RC1 mantiene los recursos artísticos de la 5.2.1; la compatibilidad con hardware físico y la variante Three.js requieren pruebas adicionales.",
+      "category": "Juego / RPG de mazmorras y fantasía oscura",
+      "saga": "Universo 404",
+      "icon": "🏰",
+      "featured": true,
+      "screenshot": "assets/screenshots/Dungeon-Deep-cinematic.webp",
+      "pages": "https://ivan7800.github.io/Dungeon-Deep/",
+      "github": "https://github.com/ivan7800/Dungeon-Deep",
+      "status": "catalogued",
+      "availability": "unverified",
+      "offline": "declared",
+      "platform": "webgl",
+      "delivery": "web-app",
+      "added": "2026-11-30"
     }
   ]
 };

@@ -168,3 +168,20 @@ test('INNSMOUTH-404 usa su portada cinematográfica AVIF en alta definición', a
   assert.ok(bytes.length > 200_000, 'La portada de alta calidad no debe sustituirse por una miniatura o compresión excesiva');
   assert.equal(bytes.subarray(4, 12).toString('ascii'), 'ftypavif', 'La imagen debe ser AVIF real');
 });
+
+
+test('Dungeon Deep está catalogado una vez con su propia portada cinematográfica de alta resolución', async () => {
+  const games = data.APPS.filter(app => app.name === 'Dungeon-Deep');
+  assert.equal(games.length, 1, 'Dungeon Deep no debe duplicarse');
+  assert.equal(games[0].screenshot, 'assets/screenshots/Dungeon-Deep-cinematic.webp');
+  assert.equal(games[0].pages, 'https://ivan7800.github.io/Dungeon-Deep/');
+  assert.equal(games[0].github, 'https://github.com/ivan7800/Dungeon-Deep');
+  assert.notEqual(games[0].screenshot, data.APPS.find(app => app.name === 'DUNGEON-404')?.screenshot);
+  const bytes = await readFile(new URL('../' + games[0].screenshot, import.meta.url));
+  assert.ok(bytes.length > 300_000, 'La carátula no debe reducirse a una miniatura borrosa');
+  assert.equal(bytes.subarray(0, 4).toString('ascii'), 'RIFF');
+  assert.equal(bytes.subarray(8, 12).toString('ascii'), 'WEBP');
+  assert.equal(bytes.subarray(12, 16).toString('ascii'), 'VP8 ');
+  assert.equal(bytes.readUInt16LE(26) & 0x3fff, 1024);
+  assert.equal(bytes.readUInt16LE(28) & 0x3fff, 1536);
+});
