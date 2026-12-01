@@ -1,5 +1,5 @@
 const CACHE_PREFIX = 'portal-apps-404-';
-const CACHE = CACHE_PREFIX + 'v41-61-afterlight-cover';
+const CACHE = CACHE_PREFIX + 'v41-62-afterlight-cinematic-hd';
 // Instalar solo el shell; carátulas se descargan y almacenan al visitarlas.
 const CORE = [
   './',

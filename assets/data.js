@@ -1,7 +1,7 @@
 window.PORTAL_DATA = {
   "META": {
     "schemaVersion": 2,
-    "release": "v41.61",
+    "release": "v41.62",
     "updated": "2026-12-01",
     "externalLinksVerifiedAt": null
   },
@@ -2139,7 +2139,7 @@ window.PORTAL_DATA = {
       "saga": "Universo 404",
       "icon": "🏍️",
       "featured": true,
-      "screenshot": "assets/screenshots/AFTERLIGHT-404-cinematic.webp",
+      "screenshot": "assets/screenshots/AFTERLIGHT-404-cinematic-hd.webp",
       "pages": "https://ivan7800.github.io/AFTERLIGHT-404/",
       "github": "https://github.com/ivan7800/AFTERLIGHT-404",
       "status": "catalogued",
