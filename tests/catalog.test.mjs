@@ -185,3 +185,18 @@ test('Dungeon Deep está catalogado una vez con su propia portada cinematográfi
   assert.equal(bytes.readUInt16LE(26) & 0x3fff, 1024);
   assert.equal(bytes.readUInt16LE(28) & 0x3fff, 1536);
 });
+
+
+test('AFTERLIGHT-404 conserva su ficha y su carátula WebP vertical HD', async () => {
+  const entries = data.APPS.filter(app => app.name === 'AFTERLIGHT-404');
+  assert.equal(entries.length, 1);
+  assert.equal(entries[0].screenshot, 'assets/screenshots/AFTERLIGHT-404-cinematic.webp');
+  assert.equal(entries[0].pages, 'https://ivan7800.github.io/AFTERLIGHT-404/');
+  assert.equal(entries[0].github, 'https://github.com/ivan7800/AFTERLIGHT-404');
+  const bytes = await readFile(new URL('../' + entries[0].screenshot, import.meta.url));
+  assert.equal(bytes.subarray(0, 4).toString('ascii'), 'RIFF');
+  assert.equal(bytes.subarray(8, 16).toString('ascii'), 'WEBPVP8 ');
+  assert.equal(bytes.readUInt16LE(26) & 0x3fff, 1024);
+  assert.equal(bytes.readUInt16LE(28) & 0x3fff, 1536);
+  assert.ok(bytes.length > 200_000, 'No sustituir por una miniatura');
+});

@@ -1,8 +1,8 @@
 window.PORTAL_DATA = {
   "META": {
     "schemaVersion": 2,
-    "release": "v41.60",
-    "updated": "2026-11-30",
+    "release": "v41.61",
+    "updated": "2026-12-01",
     "externalLinksVerifiedAt": null
   },
   "PALETTES": {
@@ -173,7 +173,8 @@ window.PORTAL_DATA = {
     "ECHO-404": "Python / SQLite / JavaScript / HTML / CSS",
     "ASHEN-PILGRIMAGE": "JavaScript / HTML / CSS / Canvas",
     "INNSMOUTH-404": "JavaScript / HTML / CSS / Canvas 2D / WebGL",
-    "Dungeon-Deep": "JavaScript / HTML / WebGL / Three.js"
+    "Dungeon-Deep": "JavaScript / HTML / WebGL / Three.js",
+    "AFTERLIGHT-404": "JavaScript / HTML / CSS / WebGL 2"
   },
   "APPS": [
     {
@@ -2129,6 +2130,24 @@ window.PORTAL_DATA = {
       "platform": "webgl",
       "delivery": "web-app",
       "added": "2026-11-30"
+    },
+    {
+      "name": "AFTERLIGHT-404",
+      "short": "Aventura de conducción y exploración en motocicleta por un valle posapocalíptico, siguiendo una misteriosa señal de radio.",
+      "description": "AFTERLIGHT-404: Beyond the Last Horizon es una aventura original de motocicleta y exploración en un valle posapocalíptico conectado. Sigue una señal de radio a lo largo de seis capítulos, investiga documentos, conversa con supervivientes y decide el destino de la Ciudadela. Incluye tres desenlaces, exploración a pie, combustible, clima dinámico, ciclo horario, guardado local y motor WebGL 2 nativo. La versión RC14 es candidata de publicación; mando físico y rendimiento real aún requieren validación.",
+      "category": "Juego / Conducción y aventura posapocalíptica",
+      "saga": "Universo 404",
+      "icon": "🏍️",
+      "featured": true,
+      "screenshot": "assets/screenshots/AFTERLIGHT-404-cinematic.webp",
+      "pages": "https://ivan7800.github.io/AFTERLIGHT-404/",
+      "github": "https://github.com/ivan7800/AFTERLIGHT-404",
+      "status": "catalogued",
+      "availability": "unverified",
+      "offline": "not-declared",
+      "platform": "webgl",
+      "delivery": "web-app",
+      "added": "2026-12-01"
     }
   ]
 };
