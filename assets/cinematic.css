@@ -132,3 +132,13 @@ html.u404-loaded .u404-loader{opacity:0;visibility:hidden;pointer-events:none}
 .visual-archive-grid{contain:layout paint style}
 .archive-card{contain:layout paint}
 @media (max-width:900px){.card-marquee{backdrop-filter:none}.app-card:after{display:none}}
+
+/* Show the complete new portrait artwork in the archive; no changes to other covers. */
+.archive-card-visual img[src="assets/screenshots/MediaForge-404-cinematic.webp"],
+.archive-card-visual img[src="assets/screenshots/Santuario-404-cinematic.webp"],
+.archive-card-visual img[src="assets/screenshots/Sandwiches-Salads-404-cinematic.webp"],
+.archive-card-visual img[src="assets/screenshots/FartLab-404-cinematic.webp"],
+.archive-card-visual img[src="assets/screenshots/The-Net-404-cinematic.webp"],
+.archive-card-visual img[src="assets/screenshots/Voice-Cari-cinematic.webp"],
+.archive-card-visual img[src="assets/screenshots/Horror-Sound-Forge-404-cinematic.webp"],
+.archive-card-visual img[src="assets/screenshots/FOCUS-404-cinematic.webp"]{object-fit:contain;object-position:center}

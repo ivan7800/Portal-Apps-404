@@ -200,3 +200,20 @@ test('AFTERLIGHT-404 conserva su ficha y su carátula WebP vertical HD', async (
   assert.equal(bytes.readUIntLE(27, 3) + 1, 1536);
   assert.ok(bytes.length > 200_000, 'No sustituir por una miniatura');
 });
+
+
+test('las ocho nuevas carátulas cinematográficas son únicas y conservan la resolución HD', async () => {
+  const names = ["MediaForge-404","Santuario-404","Sandwiches-Salads-404","FartLab-404","The-Net-404","Voice-Cari","Horror-Sound-Forge-404","FOCUS-404"];
+  for (const name of names) {
+    const entries = data.APPS.filter(app => app.name === name);
+    assert.equal(entries.length, 1, name);
+    const path = 'assets/screenshots/' + name + '-cinematic.webp';
+    assert.equal(entries[0].screenshot, path, name);
+    const bytes = await readFile(new URL('../' + path, import.meta.url));
+    assert.equal(bytes.subarray(0, 4).toString('ascii'), 'RIFF', name);
+    assert.equal(bytes.subarray(8, 16).toString('ascii'), 'WEBPVP8 ', name);
+    assert.equal(bytes.readUInt16LE(26) & 0x3fff, 1024, name);
+    assert.equal(bytes.readUInt16LE(28) & 0x3fff, 1536, name);
+    assert.ok(bytes.length > 150_000, name + ': no sustituir por miniaturas');
+  }
+});
