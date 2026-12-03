@@ -142,3 +142,6 @@ html.u404-loaded .u404-loader{opacity:0;visibility:hidden;pointer-events:none}
 .archive-card-visual img[src="assets/screenshots/Voice-Cari-cinematic.webp"],
 .archive-card-visual img[src="assets/screenshots/Horror-Sound-Forge-404-cinematic.webp"],
 .archive-card-visual img[src="assets/screenshots/FOCUS-404-cinematic.webp"]{object-fit:contain;object-position:center}
+
+/* Preserve the entire WHERE GODS ROT poster in the archive. */
+.archive-card-visual img[src="assets/screenshots/WHERE-GODS-ROT-cinematic.webp"]{object-fit:contain;object-position:center}

@@ -1,8 +1,8 @@
 window.PORTAL_DATA = {
   "META": {
     "schemaVersion": 2,
-    "release": "v41.63",
-    "updated": "2026-12-01",
+    "release": "v41.64",
+    "updated": "2026-12-03",
     "externalLinksVerifiedAt": null
   },
   "PALETTES": {
@@ -174,7 +174,8 @@ window.PORTAL_DATA = {
     "ASHEN-PILGRIMAGE": "JavaScript / HTML / CSS / Canvas",
     "INNSMOUTH-404": "JavaScript / HTML / CSS / Canvas 2D / WebGL",
     "Dungeon-Deep": "JavaScript / HTML / WebGL / Three.js",
-    "AFTERLIGHT-404": "JavaScript / HTML / CSS / WebGL 2"
+    "AFTERLIGHT-404": "JavaScript / HTML / CSS / WebGL 2",
+    "WHERE GODS ROT": "JavaScript / HTML / CSS / WebGL 2"
   },
   "APPS": [
     {
@@ -2148,6 +2149,24 @@ window.PORTAL_DATA = {
       "platform": "webgl",
       "delivery": "web-app",
       "added": "2026-12-01"
+    },
+    {
+      "name": "WHERE GODS ROT",
+      "short": "Survival horror psicológico y cósmico en el Pirineo catalán de 1996: una señal de radio, una desaparición y un pueblo que oculta algo ancestral.",
+      "description": "WHERE GODS ROT es una aventura original de terror psicológico y cósmico. Daniel Vilar, técnico de telecomunicaciones, recibe una orden de reparación cerca de Vall Negra, donde desapareció su hermano diecisiete años atrás. Explora bosques, aldeas, iglesias, el sanatorio y la mina, investiga frecuencias de radio y descubre realidades alternativas. La documentación RC29 describe catorce capítulos, 69 objetivos y cuatro desenlaces, estética PS1, combate, investigación y guardado local. La aceptación completa y las pruebas de hardware físico siguen pendientes.",
+      "category": "Juego / Survival horror psicológico y cósmico",
+      "saga": "Universo 404",
+      "icon": "◉",
+      "featured": true,
+      "screenshot": "assets/screenshots/WHERE-GODS-ROT-cinematic.webp",
+      "pages": "https://ivan7800.github.io/Where-gods-rot/",
+      "github": "https://github.com/ivan7800/Where-gods-rot",
+      "status": "catalogued",
+      "availability": "unverified",
+      "offline": "not-declared",
+      "platform": "webgl",
+      "delivery": "web-app",
+      "added": "2026-12-03"
     }
   ]
 };
