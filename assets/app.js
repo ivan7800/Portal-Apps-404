@@ -1,4 +1,4 @@
-/* I. Roig · Portal Apps 404 — Universo 404 OS v41.65 · Release Sync */
+/* I. Roig · Portal Apps 404 — Universo 404 OS v41.66 · Release Sync */
 (function () {
   'use strict';
 
@@ -14,7 +14,7 @@
   // Las imágenes del catálogo se muestran tal como están asociadas a cada app.
   // Solo una ruta marcadora explícita debe usar una portada de respaldo.
   var readyTimer = null;
-  var VERSION = 'v41.65 · Release Sync';
+  var VERSION = 'v41.66 · Release Sync';
   var UPDATED = '5 de diciembre de 2026';
   var LANGUAGES = D.LANGUAGES || {};
   var SKINS = ['cosmica', 'obsidiana', 'void', 'glass', 'terminal', 'arctic', 'synthwave'];
@@ -192,7 +192,7 @@
       var hue = (index * 47 + 18) % 360;
       return '<span class="app-shot generated-cover" style="--cover-hue:' + hue + '" role="img" aria-label="Portada de ' + esc(a.name) + '"><span class="cover-rings" aria-hidden="true"></span><span class="cover-core" aria-hidden="true">' + esc(a.icon) + '</span><span class="cover-title">' + esc(a.name) + '</span><span class="cover-category">' + esc(a.category) + '</span></span>';
     }
-    var portrait = a.name === 'INNSMOUTH-404' || a.name === 'Dungeon-Deep' || a.name === 'AFTERLIGHT-404' || a.name === 'MediaForge-404' || a.name === 'Santuario-404' || a.name === 'Sandwiches-Salads-404' || a.name === 'FartLab-404' || a.name === 'The-Net-404' || a.name === 'Voice-Cari' || a.name === 'Horror-Sound-Forge-404' || a.name === 'FOCUS-404' || a.name === 'WHERE GODS ROT' || a.name === 'HYPER SIGNAL 81';
+    var portrait = a.name === 'INNSMOUTH-404' || a.name === 'Dungeon-Deep' || a.name === 'AFTERLIGHT-404' || a.name === 'MediaForge-404' || a.name === 'Santuario-404' || a.name === 'Sandwiches-Salads-404' || a.name === 'FartLab-404' || a.name === 'The-Net-404' || a.name === 'Voice-Cari' || a.name === 'Horror-Sound-Forge-404' || a.name === 'FOCUS-404' || a.name === 'WHERE GODS ROT' || a.name === 'HYPER SIGNAL 81' || a.name === 'CRAZY-CAB-404' || a.name === 'COSMIC-CARNIVAL-404';
     return '<span class="app-shot"><img src="' + esc(a.screenshot) + '" alt="' + esc(altText || ('Vista previa de ' + a.name)) + '" loading="' + (eager ? 'eager' : 'lazy') + '" decoding="async" width="' + (portrait ? '1024' : '1280') + '" height="' + (portrait ? '1536' : '720') + '"' + (portrait ? ' style="object-fit:contain"' : '') + '></span>';
   }
   function isFavorite(name) { return state.favorites.indexOf(name) !== -1; }
@@ -1146,7 +1146,7 @@
       window.location.reload();
     });
     window.addEventListener('load', function () {
-      navigator.serviceWorker.register('./sw.js?v=41.65').then(function (registration) {
+      navigator.serviceWorker.register('./sw.js?v=41.66').then(function (registration) {
         if (registration.waiting) showUpdate(registration.waiting);
         registration.addEventListener('updatefound', function () {
           var worker = registration.installing;
