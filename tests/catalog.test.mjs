@@ -248,8 +248,8 @@ test('HYPER SIGNAL 81 tiene ficha única y carátula WebP vertical HD', async ()
 });
 
 
-test('CRAZY CAB y COSMIC CARNIVAL tienen fichas únicas y carátulas WebP HD independientes', async () => {
-  const expected = [{"name":"CRAZY-CAB-404","screenshot":"assets/screenshots/CRAZY-CAB-404-cinematic.webp","pages":"https://ivan7800.github.io/CRAZY-CAB-404/","github":"https://github.com/ivan7800/CRAZY-CAB-404"},{"name":"COSMIC-CARNIVAL-404","screenshot":"assets/screenshots/COSMIC-CARNIVAL-404-cinematic.webp","pages":"https://ivan7800.github.io/Cosmic-carnival-404/","github":"https://github.com/ivan7800/Cosmic-carnival-404"}];
+test('CRAZY CAB y COSMIC CARNIVAL tienen fichas únicas y carátulas cinematográficas horizontales independientes', async () => {
+  const expected = [{"name":"CRAZY-CAB-404","screenshot":"assets/screenshots/CRAZY-CAB-404-cinematic-wide.webp","pages":"https://ivan7800.github.io/CRAZY-CAB-404/","github":"https://github.com/ivan7800/CRAZY-CAB-404"},{"name":"COSMIC-CARNIVAL-404","screenshot":"assets/screenshots/COSMIC-CARNIVAL-404-cinematic-wide.webp","pages":"https://ivan7800.github.io/Cosmic-carnival-404/","github":"https://github.com/ivan7800/Cosmic-carnival-404"}];
   for (const app of expected) {
     const entries = data.APPS.filter(item => item.name === app.name);
     assert.equal(entries.length, 1, app.name);
@@ -257,8 +257,8 @@ test('CRAZY CAB y COSMIC CARNIVAL tienen fichas únicas y carátulas WebP HD ind
     const bytes = await readFile(new URL('../' + app.screenshot, import.meta.url));
     assert.equal(bytes.subarray(0, 4).toString('ascii'), 'RIFF');
     assert.equal(bytes.subarray(8, 16).toString('ascii'), 'WEBPVP8 ');
-    assert.equal(bytes.readUInt16LE(26) & 0x3fff, 1024);
-    assert.equal(bytes.readUInt16LE(28) & 0x3fff, 1536);
-    assert.ok(bytes.length > 200_000, 'No sustituir por miniatura');
+    assert.equal(bytes.readUInt16LE(26) & 0x3fff, 724);
+    assert.equal(bytes.readUInt16LE(28) & 0x3fff, 543);
+    assert.ok(bytes.length > 150_000, 'No sustituir por miniatura');
   }
 });

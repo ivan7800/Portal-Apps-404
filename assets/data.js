@@ -1,7 +1,7 @@
 window.PORTAL_DATA = {
   "META": {
     "schemaVersion": 2,
-    "release": "v41.66",
+    "release": "v41.67",
     "updated": "2026-12-05",
     "externalLinksVerifiedAt": null
   },
@@ -2195,7 +2195,7 @@ window.PORTAL_DATA = {
       "description": "CRAZY CAB 404 — Complete Edition es un juego independiente de conducción arcade con seis distritos, 24 destinos, cuatro conductores y desafíos de contrarreloj y acrobacias. Incluye tráfico, pasajeros, turbo, derrapes, banda sonora original Palm Bay FM, controles de teclado, mando y táctiles, renderizado WebGL y alternativa 2D. La documentación de RC.1 mantiene pendiente la aceptación manual en hardware físico.",
       "category": "Juego / Conducción arcade",
       "icon": "🚕",
-      "screenshot": "assets/screenshots/CRAZY-CAB-404-cinematic.webp",
+      "screenshot": "assets/screenshots/CRAZY-CAB-404-cinematic-wide.webp",
       "pages": "https://ivan7800.github.io/CRAZY-CAB-404/",
       "github": "https://github.com/ivan7800/CRAZY-CAB-404",
       "platform": "webgl",
@@ -2213,7 +2213,7 @@ window.PORTAL_DATA = {
       "description": "COSMIC CARNIVAL-404 — Complete Edition es un shooter arcade original con 12 mundos, 36 sectores, 18 encuentros con jefes, 60 tipos de enemigos, ocho naves y seis campanas. Incluye campaña, entrenamiento, Boss Rush, supervivencia, cooperativo local Twin Squadron, 24 temas originales, récords y logros locales. Admite teclado, mando y control táctil para P1. La documentación RC.1 indica que el equilibrio y la duración de una campaña humana aún requieren validación.",
       "category": "Juego / Shoot 'em up arcade",
       "icon": "🚀",
-      "screenshot": "assets/screenshots/COSMIC-CARNIVAL-404-cinematic.webp",
+      "screenshot": "assets/screenshots/COSMIC-CARNIVAL-404-cinematic-wide.webp",
       "pages": "https://ivan7800.github.io/Cosmic-carnival-404/",
       "github": "https://github.com/ivan7800/Cosmic-carnival-404",
       "platform": "web",
