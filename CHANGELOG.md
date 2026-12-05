@@ -1,3 +1,8 @@
+## v41.68 — 2026-12-05
+
+- GAME-STUDIO-404 PRO: ficha de aplicación de escritorio, portada vectorial, enlaces a la web y repositorio.
+- Actualización coordinada de la release y caché PWA. No se modifican las carátulas existentes.
+
 # Changelog
 
 ## v41.54 · ECHO-404 — 22 de noviembre de 2026

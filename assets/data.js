@@ -1,7 +1,7 @@
 window.PORTAL_DATA = {
   "META": {
     "schemaVersion": 2,
-    "release": "v41.67",
+    "release": "v41.68",
     "updated": "2026-12-05",
     "externalLinksVerifiedAt": null
   },
@@ -178,7 +178,8 @@ window.PORTAL_DATA = {
     "WHERE GODS ROT": "JavaScript / HTML / CSS / WebGL 2",
     "HYPER SIGNAL 81": "JavaScript / HTML / CSS",
     "CRAZY-CAB-404": "JavaScript / HTML / CSS / WebGL",
-    "COSMIC-CARNIVAL-404": "JavaScript / HTML / CSS"
+    "COSMIC-CARNIVAL-404": "JavaScript / HTML / CSS",
+    "GAME-STUDIO-404 PRO": "Python / Tkinter / JavaScript / Go"
   },
   "APPS": [
     {
@@ -2223,6 +2224,24 @@ window.PORTAL_DATA = {
       "status": "catalogued",
       "availability": "unverified",
       "delivery": "web-app",
+      "added": "2026-12-05"
+    },
+    {
+      "name": "GAME-STUDIO-404 PRO",
+      "short": "Suite local de escritorio para crear, organizar, probar y preparar la publicación de videojuegos.",
+      "description": "GAME-STUDIO-404 PRO — AI Game Development Suite reúne herramientas de diseño de mundos, combate y narrativa, prototipos, Creative Canvas, recursos multimedia, coordinación de once especialistas y control de calidad. Integra opcionalmente Codex, REA y OhMyGame MCP; los proveedores y modelos se configuran aparte. RC20 es una candidata, no GOLD. Windows x64: instalador sin firma digital disponible en GitHub Releases. La web es una presentación, no ejecuta la aplicación.",
+      "category": "Dev / Desarrollo de videojuegos · Escritorio Windows",
+      "saga": "Laboratorio 404",
+      "icon": "🎮",
+      "featured": true,
+      "screenshot": "assets/screenshots/GAME-STUDIO-404-PRO.svg",
+      "pages": "https://ivan7800.github.io/Game-studio-404/",
+      "github": "https://github.com/ivan7800/Game-studio-404",
+      "status": "catalogued",
+      "availability": "verified",
+      "offline": "not-declared",
+      "platform": "windows",
+      "delivery": "desktop-app",
       "added": "2026-12-05"
     }
   ]

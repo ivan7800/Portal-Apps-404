@@ -1,3 +1,9 @@
+## GAME-STUDIO-404 PRO — v41.68 · 5 de diciembre de 2026
+
+- Añadida la suite de desarrollo de videojuegos de escritorio Windows, con web de presentación y RC20 en GitHub Releases.
+- Carátula vectorial original; las demás fichas y carátulas se conservan.
+- RC20 no es GOLD: instalador sin firma y aceptación integral pendiente. OhMyGame es una integración externa.
+
 ## ECHO-404 · Command Center — v41.54 · 22 de noviembre de 2026
 
 - Añadido **ECHO-404**, un espacio personal para reuniones, notas, transcripciones, decisiones y tareas con vistas claras y oscuras.
