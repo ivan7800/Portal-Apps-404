@@ -1,8 +1,8 @@
 window.PORTAL_DATA = {
   "META": {
     "schemaVersion": 2,
-    "release": "v41.64",
-    "updated": "2026-12-03",
+    "release": "v41.65",
+    "updated": "2026-12-05",
     "externalLinksVerifiedAt": null
   },
   "PALETTES": {
@@ -175,7 +175,8 @@ window.PORTAL_DATA = {
     "INNSMOUTH-404": "JavaScript / HTML / CSS / Canvas 2D / WebGL",
     "Dungeon-Deep": "JavaScript / HTML / WebGL / Three.js",
     "AFTERLIGHT-404": "JavaScript / HTML / CSS / WebGL 2",
-    "WHERE GODS ROT": "JavaScript / HTML / CSS / WebGL 2"
+    "WHERE GODS ROT": "JavaScript / HTML / CSS / WebGL 2",
+    "HYPER SIGNAL 81": "JavaScript / HTML / CSS"
   },
   "APPS": [
     {
@@ -2167,6 +2168,24 @@ window.PORTAL_DATA = {
       "platform": "webgl",
       "delivery": "web-app",
       "added": "2026-12-03"
+    },
+    {
+      "name": "HYPER SIGNAL 81",
+      "short": "Arcade 3D psicodélico de avance automático, disparos, saltos y reflejos entre circuitos de neón.",
+      "description": "HYPER SIGNAL 81 es un arcade 3D de avance automático con código, gráficos y audio propios. Recorre 50 niveles con ocho familias geométricas, 30 enemigos, 12 potenciadores y 25 temas musicales procedurales. Ofrece tres modos: Normal, Pure y Endurance, récords independientes, controles de teclado, mando y táctiles, y opciones de resolución y accesibilidad visual. Según el README de R11, las pruebas con mando y GPU físicos y la aceptación offline de la PWA publicada siguen pendientes.",
+      "category": "Juego / Arcade 3D y shooter psicodélico",
+      "saga": "Universo 404",
+      "icon": "◇",
+      "featured": true,
+      "screenshot": "assets/screenshots/HYPER-SIGNAL-81-cinematic.webp",
+      "pages": "https://ivan7800.github.io/Hypersignal/",
+      "github": "https://github.com/ivan7800/Hypersignal",
+      "status": "catalogued",
+      "availability": "unverified",
+      "offline": "declared",
+      "platform": "web",
+      "delivery": "web-app",
+      "added": "2026-12-05"
     }
   ]
 };

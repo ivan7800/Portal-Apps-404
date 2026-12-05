@@ -232,3 +232,17 @@ test('WHERE GODS ROT tiene una ficha única y carátula WebP de alta resolución
   assert.equal(bytes.readUInt16LE(28) & 0x3fff, 1536);
   assert.ok(bytes.length > 200_000, 'No sustituir por una miniatura');
 });
+
+
+test('HYPER SIGNAL 81 tiene ficha única y carátula WebP vertical HD', async () => {
+  const entries = data.APPS.filter(app => app.name === 'HYPER SIGNAL 81');
+  assert.equal(entries.length, 1);
+  assert.equal(entries[0].screenshot, 'assets/screenshots/HYPER-SIGNAL-81-cinematic.webp');
+  assert.equal(entries[0].pages, 'https://ivan7800.github.io/Hypersignal/');
+  assert.equal(entries[0].github, 'https://github.com/ivan7800/Hypersignal');
+  const bytes = await readFile(new URL('../' + entries[0].screenshot, import.meta.url));
+  assert.equal(bytes.subarray(0, 4).toString('ascii'), 'RIFF');
+  assert.equal(bytes.subarray(8, 16).toString('ascii'), 'WEBPVP8 ');
+  assert.equal(bytes.readUInt16LE(26) & 0x3fff, 1024);
+  assert.equal(bytes.readUInt16LE(28) & 0x3fff, 1536);
+});
