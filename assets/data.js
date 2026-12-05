@@ -1,7 +1,7 @@
 window.PORTAL_DATA = {
   "META": {
     "schemaVersion": 2,
-    "release": "v41.68",
+    "release": "v41.69",
     "updated": "2026-12-05",
     "externalLinksVerifiedAt": null
   },
@@ -179,7 +179,8 @@ window.PORTAL_DATA = {
     "HYPER SIGNAL 81": "JavaScript / HTML / CSS",
     "CRAZY-CAB-404": "JavaScript / HTML / CSS / WebGL",
     "COSMIC-CARNIVAL-404": "JavaScript / HTML / CSS",
-    "GAME-STUDIO-404 PRO": "Python / Tkinter / JavaScript / Go"
+    "GAME-STUDIO-404 PRO": "Python / Tkinter / JavaScript / Go",
+    "ASHEN-CYCLE-404": "JavaScript / HTML / CSS"
   },
   "APPS": [
     {
@@ -2242,6 +2243,24 @@ window.PORTAL_DATA = {
       "offline": "not-declared",
       "platform": "windows",
       "delivery": "desktop-app",
+      "added": "2026-12-05"
+    },
+    {
+      "name": "ASHEN-CYCLE-404",
+      "short": "Roguelite de fantasía oscura: construye una ruta circular con cartas, combate automáticamente y decide cuándo regresar al fuego.",
+      "description": "ASHEN CYCLE 404 v0.3.0 es un roguelite web original de expediciones circulares. Incluye cinco clases, cuatro capítulos con jefes únicos, 31 cartas, 11 enemigos ordinarios, cuatro jefes, 12 talentos, equipo y botín, seis edificios de campamento, guardado local y exportación/importación JSON. La ruta procedural y el combate automático se combinan con decisiones tácticas de construcción y retirada. Gráficos pixel art originales, audio sintetizado y PWA offline tras la primera carga. No requiere backend ni cuentas.",
+      "category": "Juego / Roguelite de fantasía oscura",
+      "saga": "Universo 404",
+      "icon": "🔥",
+      "featured": true,
+      "screenshot": "assets/screenshots/ASHEN-CYCLE-404-cinematic.webp",
+      "pages": "https://ivan7800.github.io/Ashen-cycle-404/",
+      "github": "https://github.com/ivan7800/Ashen-cycle-404",
+      "status": "catalogued",
+      "availability": "unverified",
+      "offline": "declared",
+      "platform": "web",
+      "delivery": "web-app",
       "added": "2026-12-05"
     }
   ]

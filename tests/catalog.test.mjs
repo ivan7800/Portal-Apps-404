@@ -262,3 +262,18 @@ test('CRAZY CAB y COSMIC CARNIVAL tienen fichas únicas y carátulas cinematogr�
     assert.ok(bytes.length > 150_000, 'No sustituir por miniatura');
   }
 });
+
+
+test('ASHEN CYCLE tiene ficha única y carátula cinematográfica panorámica de alta resolución', async () => {
+  const entries = data.APPS.filter(app => app.name === 'ASHEN-CYCLE-404');
+  assert.equal(entries.length, 1);
+  assert.equal(entries[0].screenshot, 'assets/screenshots/ASHEN-CYCLE-404-cinematic.webp');
+  assert.equal(entries[0].pages, 'https://ivan7800.github.io/Ashen-cycle-404/');
+  assert.equal(entries[0].github, 'https://github.com/ivan7800/Ashen-cycle-404');
+  const bytes = await readFile(new URL('../' + entries[0].screenshot, import.meta.url));
+  assert.equal(bytes.subarray(0, 4).toString('ascii'), 'RIFF');
+  assert.equal(bytes.subarray(8, 16).toString('ascii'), 'WEBPVP8 ');
+  assert.equal(bytes.readUInt16LE(26) & 0x3fff, 1672);
+  assert.equal(bytes.readUInt16LE(28) & 0x3fff, 941);
+  assert.ok(bytes.length > 200_000);
+});
