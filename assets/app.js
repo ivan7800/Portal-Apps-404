@@ -1,4 +1,4 @@
-/* I. Roig · Portal Apps 404 — Universo 404 OS v41.70 · Release Sync */
+/* I. Roig · Portal Apps 404 — Universo 404 OS v41.71 · Release Sync */
 (function () {
   'use strict';
 
@@ -14,7 +14,7 @@
   // Las imágenes del catálogo se muestran tal como están asociadas a cada app.
   // Solo una ruta marcadora explícita debe usar una portada de respaldo.
   var readyTimer = null;
-  var VERSION = 'v41.70 · Release Sync';
+  var VERSION = 'v41.71 · Release Sync';
   var UPDATED = '6 de diciembre de 2026';
   var LANGUAGES = D.LANGUAGES || {};
   var SKINS = ['cosmica', 'obsidiana', 'void', 'glass', 'terminal', 'arctic', 'synthwave'];
@@ -194,7 +194,7 @@
     }
     var portrait = a.name === 'INNSMOUTH-404' || a.name === 'Dungeon-Deep' || a.name === 'AFTERLIGHT-404' || a.name === 'MediaForge-404' || a.name === 'Santuario-404' || a.name === 'Sandwiches-Salads-404' || a.name === 'FartLab-404' || a.name === 'The-Net-404' || a.name === 'Voice-Cari' || a.name === 'Horror-Sound-Forge-404' || a.name === 'FOCUS-404' || a.name === 'WHERE GODS ROT' || a.name === 'HYPER SIGNAL 81';
     var arcadeWide = a.name === 'CRAZY-CAB-404' || a.name === 'COSMIC-CARNIVAL-404';
-    return '<span class="app-shot"><img src="' + esc(a.screenshot) + '" alt="' + esc(altText || ('Vista previa de ' + a.name)) + '" loading="' + (eager ? 'eager' : 'lazy') + '" decoding="async" width="' + (a.name === 'ASHEN-CYCLE-404' ? '1672' : arcadeWide ? '724' : portrait ? '1024' : '1280') + '" height="' + (a.name === 'ASHEN-CYCLE-404' ? '941' : arcadeWide ? '543' : portrait ? '1536' : '720') + '"' + (portrait || arcadeWide ? ' style="object-fit:contain"' : '') + '></span>';
+    return '<span class="app-shot"><img src="' + esc(a.screenshot) + '" alt="' + esc(altText || ('Vista previa de ' + a.name)) + '" loading="' + (eager ? 'eager' : 'lazy') + '" decoding="async" width="' + (a.name === 'SWARM-404-ENGINE' ? '1600' : a.name === 'ASHEN-CYCLE-404' ? '1672' : arcadeWide ? '724' : portrait ? '1024' : '1280') + '" height="' + (a.name === 'SWARM-404-ENGINE' ? '900' : a.name === 'ASHEN-CYCLE-404' ? '941' : arcadeWide ? '543' : portrait ? '1536' : '720') + '"' + (portrait || arcadeWide ? ' style="object-fit:contain"' : '') + '></span>';
   }
   function isFavorite(name) { return state.favorites.indexOf(name) !== -1; }
 
@@ -1147,7 +1147,7 @@
       window.location.reload();
     });
     window.addEventListener('load', function () {
-      navigator.serviceWorker.register('./sw.js?v=41.70').then(function (registration) {
+      navigator.serviceWorker.register('./sw.js?v=41.71').then(function (registration) {
         if (registration.waiting) showUpdate(registration.waiting);
         registration.addEventListener('updatefound', function () {
           var worker = registration.installing;

@@ -1,7 +1,7 @@
 window.PORTAL_DATA = {
   "META": {
     "schemaVersion": 2,
-    "release": "v41.70",
+    "release": "v41.71",
     "updated": "2026-12-06",
     "externalLinksVerifiedAt": null
   },
@@ -2266,14 +2266,14 @@ window.PORTAL_DATA = {
     },
     {
       "name": "SWARM-404-ENGINE",
-      "short": "Laboratorio de mundos vivos: simulación autónoma, personajes, proyectos, narrativa e informes.",
-      "description": "SWARM-404 ENGINE 1.0 — Complete Web Edition permite simular hasta 1.000 habitantes, crear mundos con seis escenarios diferenciados y una plantilla clásica, intervenir en sus recursos, explorar mapas y relaciones, investigar alternativas y exportar informes. Incluye seis paletas, tres estilos, biblioteca local IndexedDB, asistente de mundos y demo jugable. La web funciona sin backend con reglas heurísticas y PWA offline después de la primera carga. Ollama, extracción PDF y API local requieren Desktop RC18; la traducción es parcial y no se ofrecen predicciones científicas validadas.",
-      "category": "Dev / Simulación multiagente y narrativa",
+      "short": "Intelligence Studio: auditoría de repositorios, verificación técnica, equipos de IA, memoria de proyectos y simulación multiagente.",
+      "description": "SWARM-404 Intelligence Studio 2.0 RC9 reúne auditoría estática de repositorios públicos fijados a un commit, verificación técnica, equipos de especialistas, memoria local de proyectos, flujos de trabajo e intercambio manual de informes con Game Studio. GitHub Pages permite análisis estático y coordinación manual de prompts; no llama a modelos ni ejecuta código de terceros. Desktop requiere Python 3.10+ y permite Ollama y proveedores cloud opcionales autorizados. Conserva el simulador de mundos 1.0, con reglas heurísticas y PWA offline tras la primera carga. Los hallazgos son candidatos a revisión, no una certificación de seguridad. La aceptación en hardware físico y con proveedores reales sigue pendiente.",
+      "category": "Dev / IA multiagente, auditoría y simulación",
       "saga": "Laboratorio 404",
       "icon": "⬡",
       "featured": true,
-      "screenshot": "assets/screenshots/SWARM-404-ENGINE-cinematic.svg",
-      "poster": "assets/screenshots/SWARM-404-ENGINE-poster.svg",
+      "screenshot": "assets/screenshots/SWARM-404-ENGINE-cinematic.webp",
+      "poster": "assets/screenshots/SWARM-404-ENGINE-poster.webp",
       "pages": "https://ivan7800.github.io/SWARM-404-ENGINE/",
       "github": "https://github.com/ivan7800/SWARM-404-ENGINE",
       "status": "catalogued",

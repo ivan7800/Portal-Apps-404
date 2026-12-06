@@ -277,3 +277,19 @@ test('ASHEN CYCLE tiene ficha única y carátula cinematográfica panorámica de
   assert.equal(bytes.readUInt16LE(28) & 0x3fff, 941);
   assert.ok(bytes.length > 200_000);
 });
+
+
+test('SWARM-404 Intelligence Studio tiene una ficha única, portada panorámica y carátula vertical HD', async () => {
+  const entries = data.APPS.filter(app => app.name === 'SWARM-404-ENGINE');
+  assert.equal(entries.length, 1);
+  assert.equal(entries[0].pages, 'https://ivan7800.github.io/SWARM-404-ENGINE/');
+  for (const [key, path, width, height] of [["screenshot","assets/screenshots/SWARM-404-ENGINE-cinematic.webp",1600,900],["poster","assets/screenshots/SWARM-404-ENGINE-poster.webp",1024,1536]]) {
+    assert.equal(entries[0][key], path);
+    const bytes = await readFile(new URL('../' + path, import.meta.url));
+    assert.equal(bytes.subarray(0, 4).toString('ascii'), 'RIFF');
+    assert.equal(bytes.subarray(8, 16).toString('ascii'), 'WEBPVP8 ');
+    assert.equal(bytes.readUInt16LE(26) & 0x3fff, width);
+    assert.equal(bytes.readUInt16LE(28) & 0x3fff, height);
+    assert.ok(bytes.length > 200_000);
+  }
+});
