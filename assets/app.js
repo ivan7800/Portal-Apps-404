@@ -1,4 +1,4 @@
-/* I. Roig · Portal Apps 404 — Universo 404 OS v41.69 · Release Sync */
+/* I. Roig · Portal Apps 404 — Universo 404 OS v41.70 · Release Sync */
 (function () {
   'use strict';
 
@@ -14,8 +14,8 @@
   // Las imágenes del catálogo se muestran tal como están asociadas a cada app.
   // Solo una ruta marcadora explícita debe usar una portada de respaldo.
   var readyTimer = null;
-  var VERSION = 'v41.69 · Release Sync';
-  var UPDATED = '5 de diciembre de 2026';
+  var VERSION = 'v41.70 · Release Sync';
+  var UPDATED = '6 de diciembre de 2026';
   var LANGUAGES = D.LANGUAGES || {};
   var SKINS = ['cosmica', 'obsidiana', 'void', 'glass', 'terminal', 'arctic', 'synthwave'];
   var SKIN_NAMES = { cosmica: 'Cósmica', obsidiana: 'Obsidiana', void: 'Void OLED', glass: 'Glass', terminal: 'Terminal', arctic: 'Arctic', synthwave: 'Synthwave' };
@@ -552,7 +552,7 @@
       '<div class="modal-shot">' + coverHTML(a, 'Vista previa de ' + a.name, true).replace('class="app-shot"', 'class="app-shot modal-shot-visual"') + '<span class="modal-saga">' + esc(a.saga) + '</span></div>' +
       '<div class="modal-content"><div class="modal-heading"><div><p class="kicker">' + esc(a.category) + '</p><h2 id="modal-title">' + esc(a.name) + '</h2></div><button class="modal-fav" id="modal-fav" data-fav="' + esc(a.name) + '" aria-pressed="' + isFavorite(a.name) + '">' + (isFavorite(a.name) ? '★ Favorita' : '☆ Favorita') + '</button></div>' +
       '<p class="modal-description" id="modal-description">' + esc(a.description || a.short) + '</p><div class="modal-tags"><span class="status-label ' + meta.statusClass + '">● ' + esc(meta.status) + '</span><span>' + esc(meta.availability) + '</span><span>' + esc(meta.platform) + '</span><span>' + esc(meta.offline) + '</span><span>' + esc(LANGUAGES[a.name] || 'JavaScript') + '</span></div>' +
-      '<div class="modal-actions"><a class="primary" href="' + esc(a.pages) + '" target="_blank" rel="noopener noreferrer" aria-label="' + esc(primaryLabel.replace(' ↗', '')) + '; se abre en otra pestaña">' + esc(primaryLabel) + '</a>' + (a.delivery === 'repository' ? '' : '<a class="ghost" href="' + esc(a.github) + '" target="_blank" rel="noopener noreferrer" aria-label="Ver repositorio; se abre en otra pestaña">Ver repositorio</a>') + '<button class="ghost" id="share-app">Compartir ficha</button></div>' +
+      '<div class="modal-actions"><a class="primary" href="' + esc(a.pages) + '" target="_blank" rel="noopener noreferrer" aria-label="' + esc(primaryLabel.replace(' ↗', '')) + '; se abre en otra pestaña">' + esc(primaryLabel) + '</a>' + (a.delivery === 'repository' ? '' : '<a class="ghost" href="' + esc(a.github) + '" target="_blank" rel="noopener noreferrer" aria-label="Ver repositorio; se abre en otra pestaña">Ver repositorio</a>') + (a.poster ? '<a class="ghost" href="' + esc(a.poster) + '" target="_blank" rel="noopener noreferrer">Ver carátula vertical</a>' : '') + '<button class="ghost" id="share-app">Compartir ficha</button></div>' +
       '<div class="modal-qr"><canvas id="app-qr" width="180" height="180" role="img" aria-label="Código QR para abrir ' + esc(a.name) + '"></canvas><div><p class="kicker">Salto entre dispositivos</p><h3>Abrir desde el móvil</h3><p>Escanea este código. Se genera localmente y no envía la dirección a ningún servidor.</p><button class="ghost compact" id="download-qr">Descargar QR</button></div></div>' +
       (related.length ? '<div class="modal-related"><p class="kicker">Conexiones 404</p><h3>También te puede servir</h3><div class="related-grid">' + related.map(function (r) { return '<button data-app="' + esc(r.name) + '"><span>' + esc(r.icon) + '</span><span><strong>' + esc(r.name) + '</strong><small>' + esc(r.category) + '</small></span><b>→</b></button>'; }).join('') + '</div></div>' : '') +
       '</div></div></div>';
@@ -1147,7 +1147,7 @@
       window.location.reload();
     });
     window.addEventListener('load', function () {
-      navigator.serviceWorker.register('./sw.js?v=41.69').then(function (registration) {
+      navigator.serviceWorker.register('./sw.js?v=41.70').then(function (registration) {
         if (registration.waiting) showUpdate(registration.waiting);
         registration.addEventListener('updatefound', function () {
           var worker = registration.installing;
