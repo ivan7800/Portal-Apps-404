@@ -76,6 +76,7 @@ for (const [index, app] of apps.entries()) {
   }
   const shot = resolve(root, app.screenshot || '');
   if (!shot.startsWith(root + '/') || !existsSync(shot)) fail(`${label}: captura no encontrada (${app.screenshot}).`);
+  if (app.poster) { const poster = resolve(root, app.poster); if (!poster.startsWith(root + '/assets/screenshots/') || !existsSync(poster)) fail(`${label}: carátula vertical no encontrada (${app.poster}).`); }
   if (!data.LANGUAGES?.[app.name]) warn(`${label}: tecnología no declarada; se mostrará JavaScript.`);
   if (app.delivery === 'repository' && app.pages !== app.github) fail(`${label}: delivery repository requiere pages y github idénticos.`);
 }
@@ -87,7 +88,7 @@ if (sagas.length !== 7) fail(`El mapa orbital requiere 7 mundos y el catálogo d
 
 const files = await walk(root);
 // El tamaño o número de archivos no determina por sí mismo un fallo.
-const referencedScreenshots = new Set(apps.map(app => app.screenshot));
+const referencedScreenshots = new Set(apps.flatMap(app => [app.screenshot, app.poster].filter(Boolean)));
 for (const name of await readdir(join(root, 'assets', 'screenshots'))) {
   const path = 'assets/screenshots/' + name;
   if (!referencedScreenshots.has(path)) warn('Carátula sin ficha activa: ' + path);
