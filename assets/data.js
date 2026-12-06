@@ -1,8 +1,8 @@
 window.PORTAL_DATA = {
   "META": {
     "schemaVersion": 2,
-    "release": "v41.69",
-    "updated": "2026-12-05",
+    "release": "v41.70",
+    "updated": "2026-12-06",
     "externalLinksVerifiedAt": null
   },
   "PALETTES": {
@@ -53,6 +53,7 @@ window.PORTAL_DATA = {
     }
   },
   "LANGUAGES": {
+    "SWARM-404-ENGINE": "JavaScript/Python",
     "Web-Architect": "JavaScript",
     "Biblioteca-de-Sue-os": "JavaScript",
     "Tarot": "JavaScript",
@@ -2262,6 +2263,25 @@ window.PORTAL_DATA = {
       "platform": "web",
       "delivery": "web-app",
       "added": "2026-12-05"
+    },
+    {
+      "name": "SWARM-404-ENGINE",
+      "short": "Laboratorio de mundos vivos: simulación autónoma, personajes, proyectos, narrativa e informes.",
+      "description": "SWARM-404 ENGINE 1.0 — Complete Web Edition permite simular hasta 1.000 habitantes, crear mundos con seis escenarios diferenciados y una plantilla clásica, intervenir en sus recursos, explorar mapas y relaciones, investigar alternativas y exportar informes. Incluye seis paletas, tres estilos, biblioteca local IndexedDB, asistente de mundos y demo jugable. La web funciona sin backend con reglas heurísticas y PWA offline después de la primera carga. Ollama, extracción PDF y API local requieren Desktop RC18; la traducción es parcial y no se ofrecen predicciones científicas validadas.",
+      "category": "Dev / Simulación multiagente y narrativa",
+      "saga": "Laboratorio 404",
+      "icon": "⬡",
+      "featured": true,
+      "screenshot": "assets/screenshots/SWARM-404-ENGINE-cinematic.svg",
+      "poster": "assets/screenshots/SWARM-404-ENGINE-poster.svg",
+      "pages": "https://ivan7800.github.io/SWARM-404-ENGINE/",
+      "github": "https://github.com/ivan7800/SWARM-404-ENGINE",
+      "status": "catalogued",
+      "availability": "verified",
+      "offline": "declared",
+      "platform": "web",
+      "delivery": "web-app",
+      "added": "2026-12-06"
     }
   ]
 };
