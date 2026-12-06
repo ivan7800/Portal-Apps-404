@@ -1,3 +1,9 @@
+## v41.70 — SWARM-404 ENGINE · 6 de diciembre de 2026
+
+- Nueva ficha de Complete Web Edition, portada panorámica 1280 × 720 y carátula vertical 1024 × 1536 originales en SVG. Ambas accesibles desde el catálogo.
+- Se preservan las fichas y carátulas anteriores. Versión y caché PWA sincronizadas.
+- Web heurística local-first; Desktop RC18 y localización parcial documentados. No se afirma GOLD global.
+
 ## GAME-STUDIO-404 PRO — v41.68 · 5 de diciembre de 2026
 
 - Añadida la suite de desarrollo de videojuegos de escritorio Windows, con web de presentación y RC20 en GitHub Releases.
