@@ -1,8 +1,8 @@
 window.PORTAL_DATA = {
   "META": {
     "schemaVersion": 2,
-    "release": "v41.71",
-    "updated": "2026-12-06",
+    "release": "v41.72",
+    "updated": "2026-12-07",
     "externalLinksVerifiedAt": null
   },
   "PALETTES": {
@@ -181,7 +181,8 @@ window.PORTAL_DATA = {
     "CRAZY-CAB-404": "JavaScript / HTML / CSS / WebGL",
     "COSMIC-CARNIVAL-404": "JavaScript / HTML / CSS",
     "GAME-STUDIO-404 PRO": "Python / Tkinter / JavaScript / Go",
-    "ASHEN-CYCLE-404": "JavaScript / HTML / CSS"
+    "ASHEN-CYCLE-404": "JavaScript / HTML / CSS",
+    "BLACKWATER-FALLS-404": "JavaScript / HTML / CSS / WebGL"
   },
   "APPS": [
     {
@@ -2282,6 +2283,25 @@ window.PORTAL_DATA = {
       "platform": "web",
       "delivery": "web-app",
       "added": "2026-12-06"
+    },
+    {
+      "name": "BLACKWATER-FALLS-404",
+      "short": "Investigación 3D y horror retro en un pueblo nevado: siete días de desapariciones, enigmas y señales de radio.",
+      "description": "BLACKWATER FALLS 404 — La frecuencia de los ausentes (RC19) es una aventura original de investigación y horror retro en 3D. Explora doce localizaciones con interiores, conduce por el pueblo, interroga a 35 habitantes, reúne evidencias y reconstruye los sucesos de siete días, del 25 al 31 de diciembre. Incluye seis desenlaces, investigaciones secundarias, anomalías, radio KBF, audio procedural, cámara en primera y tercera persona, WebGL con alternativa Canvas, controles de teclado, mando y táctiles, guardado local y PWA. La aceptación en hardware físico sigue pendiente.",
+      "category": "Juego / Investigación y horror retro",
+      "saga": "Universo 404",
+      "icon": "📻",
+      "featured": true,
+      "screenshot": "assets/screenshots/BLACKWATER-FALLS-404-cinematic.webp",
+      "poster": "assets/screenshots/BLACKWATER-FALLS-404-poster.webp",
+      "pages": "https://ivan7800.github.io/BLACKWATER-FALLS-404/",
+      "github": "https://github.com/ivan7800/BLACKWATER-FALLS-404",
+      "status": "catalogued",
+      "availability": "verified",
+      "offline": "declared",
+      "platform": "webgl",
+      "delivery": "web-app",
+      "added": "2026-12-07"
     }
   ]
 };
