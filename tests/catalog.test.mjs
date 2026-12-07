@@ -300,7 +300,7 @@ test('BLACKWATER FALLS tiene ficha única, portada panorámica y carátula verti
   assert.equal(entries.length, 1);
   assert.equal(entries[0].pages, 'https://ivan7800.github.io/BLACKWATER-FALLS-404/');
   assert.equal(entries[0].github, 'https://github.com/ivan7800/BLACKWATER-FALLS-404');
-  for (const [key, path, width, height] of [["screenshot","assets/screenshots/BLACKWATER-FALLS-404-cinematic.webp",1600,900],["poster","assets/screenshots/BLACKWATER-FALLS-404-poster.webp",1024,1536]]) {
+  for (const [key, path, width, height] of [["screenshot","assets/screenshots/BLACKWATER-FALLS-404-cinematic-hd.webp",1672,941],["poster","assets/screenshots/BLACKWATER-FALLS-404-poster-hd.webp",1024,1536]]) {
     assert.equal(entries[0][key], path);
     const bytes = await readFile(new URL('../' + path, import.meta.url));
     assert.equal(bytes.subarray(0, 4).toString('ascii'), 'RIFF');

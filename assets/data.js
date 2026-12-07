@@ -1,7 +1,7 @@
 window.PORTAL_DATA = {
   "META": {
     "schemaVersion": 2,
-    "release": "v41.72",
+    "release": "v41.73",
     "updated": "2026-12-07",
     "externalLinksVerifiedAt": null
   },
@@ -2292,8 +2292,8 @@ window.PORTAL_DATA = {
       "saga": "Universo 404",
       "icon": "📻",
       "featured": true,
-      "screenshot": "assets/screenshots/BLACKWATER-FALLS-404-cinematic.webp",
-      "poster": "assets/screenshots/BLACKWATER-FALLS-404-poster.webp",
+      "screenshot": "assets/screenshots/BLACKWATER-FALLS-404-cinematic-hd.webp",
+      "poster": "assets/screenshots/BLACKWATER-FALLS-404-poster-hd.webp",
       "pages": "https://ivan7800.github.io/BLACKWATER-FALLS-404/",
       "github": "https://github.com/ivan7800/BLACKWATER-FALLS-404",
       "status": "catalogued",
