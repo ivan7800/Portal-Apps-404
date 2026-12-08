@@ -1,5 +1,5 @@
 const CACHE_PREFIX = 'portal-apps-404-';
-const CACHE = CACHE_PREFIX + 'v41-73-blackwater-cinematic-hd';
+const CACHE = CACHE_PREFIX + 'v41-74-event-horizon-abyssal-signal';
 // Instalar solo el shell; carátulas se descargan y almacenan al visitarlas.
 const CORE = [
   './',

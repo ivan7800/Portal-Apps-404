@@ -1,3 +1,9 @@
+## v41.74 — EVENT HORIZON 404 + ABYSSAL SIGNAL 404 · 8 de diciembre de 2026
+
+- Dos fichas de juegos de terror espacial, con portada panorámica 1280 × 720 y carátula vertical 1024 × 1536 propias en SVG.
+- EVENT HORIZON enlaza a GitHub Pages; ABYSSAL SIGNAL se cataloga como proyecto experimental y enlaza al repositorio mientras su publicación permanece bloqueada por la documentación de derechos.
+- Se preservan las fichas y recursos previos. Release, fecha y caché PWA sincronizadas; portadas bajo demanda.
+
 ## v41.70 — SWARM-404 ENGINE · 6 de diciembre de 2026
 
 - Nueva ficha de Complete Web Edition, portada panorámica 1280 × 720 y carátula vertical 1024 × 1536 originales en SVG. Ambas accesibles desde el catálogo.

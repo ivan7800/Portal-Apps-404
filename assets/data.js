@@ -1,8 +1,8 @@
 window.PORTAL_DATA = {
   "META": {
     "schemaVersion": 2,
-    "release": "v41.73",
-    "updated": "2026-12-07",
+    "release": "v41.74",
+    "updated": "2026-12-08",
     "externalLinksVerifiedAt": null
   },
   "PALETTES": {
@@ -53,6 +53,8 @@ window.PORTAL_DATA = {
     }
   },
   "LANGUAGES": {
+    "EVENT-HORIZON-404": "JavaScript",
+    "ABYSSAL-SIGNAL-404": "JavaScript",
     "SWARM-404-ENGINE": "JavaScript/Python",
     "Web-Architect": "JavaScript",
     "Biblioteca-de-Sue-os": "JavaScript",
@@ -2302,6 +2304,44 @@ window.PORTAL_DATA = {
       "platform": "webgl",
       "delivery": "web-app",
       "added": "2026-12-07"
+    },
+    {
+      "name": "EVENT-HORIZON-404",
+      "short": "Survival horror espacial en primera persona: sobrevive a bordo de NÉMESIS-09, en el año 2187.",
+      "description": "EVENT HORIZON 404 — Industrial Horror RC2 es un FPS de terror espacial con siete sectores principales, doce hitos de campaña, ocho arquetipos de criaturas y cuatro finales. Explora la estación NÉMESIS-09, gestiona oxígeno y cordura, resuelve terminales y afronta una fractura temporal. WebGL con alternativa Canvas, audio procedural, guardado y controles de teclado y mando. La aceptación en GPU y mando físicos sigue pendiente.",
+      "category": "Juego / FPS survival horror espacial",
+      "saga": "Universo 404",
+      "icon": "◉",
+      "featured": true,
+      "screenshot": "assets/screenshots/EVENT-HORIZON-404-cinematic.svg",
+      "poster": "assets/screenshots/EVENT-HORIZON-404-poster.svg",
+      "pages": "https://ivan7800.github.io/Event-horizon-404/",
+      "github": "https://github.com/ivan7800/Event-horizon-404",
+      "status": "catalogued",
+      "availability": "unverified",
+      "offline": "declared",
+      "platform": "webgl",
+      "delivery": "web-app",
+      "added": "2026-12-08"
+    },
+    {
+      "name": "ABYSSAL-SIGNAL-404",
+      "short": "Shooter de terror cósmico sobre raíles: desciende por dimensiones imposibles y descifra el expediente Lázaro.",
+      "description": "ABYSSAL SIGNAL 404, desarrollado con SPECTRAL ENGINE 404, combina acción 3D sobre raíles, cordura, combate y horror cósmico. DESCENT ofrece 30 recorridos en diez dimensiones; TRANSMISSION incluye tres sectores y tres finales. Cuenta con Academia, Supervivencia, hangar, arsenal, música procedural y editor SPECTRAL STUDIO. Proyecto en desarrollo: su documentación mantiene bloqueada la publicación de Pages hasta aclarar los derechos de redistribución. Esta ficha enlaza únicamente al repositorio, no activa el despliegue.",
+      "category": "Juego / Shooter 3D y horror cósmico",
+      "saga": "Universo 404",
+      "icon": "◇",
+      "featured": true,
+      "screenshot": "assets/screenshots/ABYSSAL-SIGNAL-404-cinematic.svg",
+      "poster": "assets/screenshots/ABYSSAL-SIGNAL-404-poster.svg",
+      "pages": "https://github.com/ivan7800/Abyssal-signal-404",
+      "github": "https://github.com/ivan7800/Abyssal-signal-404",
+      "status": "experimental",
+      "availability": "unverified",
+      "offline": "not-declared",
+      "platform": "webgl",
+      "delivery": "repository",
+      "added": "2026-12-08"
     }
   ]
 };
