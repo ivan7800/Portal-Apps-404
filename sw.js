@@ -1,5 +1,5 @@
 const CACHE_PREFIX = 'portal-apps-404-';
-const CACHE = CACHE_PREFIX + 'v41-74-event-horizon-abyssal-signal';
+const CACHE = CACHE_PREFIX + 'v41-75-hollow-kingdom';
 // Instalar solo el shell; carátulas se descargan y almacenan al visitarlas.
 const CORE = [
   './',
