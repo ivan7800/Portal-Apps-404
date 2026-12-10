@@ -1,8 +1,8 @@
 window.PORTAL_DATA = {
   "META": {
     "schemaVersion": 2,
-    "release": "v41.74",
-    "updated": "2026-12-08",
+    "release": "v41.75",
+    "updated": "2026-12-10",
     "externalLinksVerifiedAt": null
   },
   "PALETTES": {
@@ -53,6 +53,7 @@ window.PORTAL_DATA = {
     }
   },
   "LANGUAGES": {
+    "HOLLOW-KINGDOM-404": "JavaScript",
     "EVENT-HORIZON-404": "JavaScript",
     "ABYSSAL-SIGNAL-404": "JavaScript",
     "SWARM-404-ENGINE": "JavaScript/Python",
@@ -2342,6 +2343,25 @@ window.PORTAL_DATA = {
       "platform": "webgl",
       "delivery": "repository",
       "added": "2026-12-08"
+    },
+    {
+      "name": "HOLLOW-KINGDOM-404",
+      "short": "RPG de fantasía oscura en primera persona: explora un reino enterrado y descubre los dioses que duermen bajo la piedra.",
+      "description": "HOLLOW KINGDOM-404 — The Gods Beneath the Stone es una aventura RPG 3D de fantasía oscura en primera persona. Explora ruinas y regiones subterráneas, combate, descubre relatos y secretos y gestiona tus recursos. Incluye interfaz en español e inglés, controles de teclado, ratón y mando, renderizado WebGL y preparación PWA con recursos locales. El despliegue de GitHub Pages está disponible; la aceptación de una partida completa y en hardware físico no se ha verificado desde el portal.",
+      "category": "Juego / RPG de fantasía oscura en primera persona",
+      "saga": "Universo 404",
+      "icon": "♜",
+      "featured": true,
+      "screenshot": "assets/screenshots/HOLLOW-KINGDOM-404-cinematic.svg",
+      "poster": "assets/screenshots/HOLLOW-KINGDOM-404-poster.svg",
+      "pages": "https://ivan7800.github.io/HOLLOW-KINGDOM-404/",
+      "github": "https://github.com/ivan7800/HOLLOW-KINGDOM-404",
+      "status": "catalogued",
+      "availability": "verified",
+      "offline": "declared",
+      "platform": "webgl",
+      "delivery": "web-app",
+      "added": "2026-12-10"
     }
   ]
 };

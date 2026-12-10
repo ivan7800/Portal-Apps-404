@@ -1,3 +1,9 @@
+## v41.75 — HOLLOW KINGDOM 404 · 10 de diciembre de 2026
+
+- Nueva ficha de The Gods Beneath the Stone; portada panorámica 1280 × 720 y carátula vertical 1024 × 1536, composiciones editoriales a partir del arte del propio juego (`art/cover.png`, blob `896cd653ded863aab6948d67a4bf7883f5d83d81`). SVG autónomos, sin peticiones externas, con tipografía y encuadres específicos.
+- 161 aplicaciones previstas (133 fichas base y 28 extensiones). Se conservan las fichas y recursos anteriores; caché bajo demanda, fecha y release sincronizadas.
+- GitHub Pages del juego desplegado; no se certifica una partida completa ni pruebas de hardware.
+
 ## v41.74 — EVENT HORIZON 404 + ABYSSAL SIGNAL 404 · 8 de diciembre de 2026
 
 - Dos fichas de juegos de terror espacial, con portada panorámica 1280 × 720 y carátula vertical 1024 × 1536 propias en SVG.
