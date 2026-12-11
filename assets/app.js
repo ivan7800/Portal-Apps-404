@@ -15,7 +15,7 @@
   // Solo una ruta marcadora explícita debe usar una portada de respaldo.
   var readyTimer = null;
   var VERSION = 'v41.76 · Release Sync';
-  var UPDATED = '10 de diciembre de 2026';
+  var UPDATED = '11 de diciembre de 2026';
   var LANGUAGES = D.LANGUAGES || {};
   var SKINS = ['cosmica', 'obsidiana', 'void', 'glass', 'terminal', 'arctic', 'synthwave'];
   var SKIN_NAMES = { cosmica: 'Cósmica', obsidiana: 'Obsidiana', void: 'Void OLED', glass: 'Glass', terminal: 'Terminal', arctic: 'Arctic', synthwave: 'Synthwave' };
