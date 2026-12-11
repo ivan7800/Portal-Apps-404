@@ -1,3 +1,8 @@
+## v41.76 — THE DROWNED LIGHT 404 · 11 de diciembre de 2026
+
+- Nueva ficha de terror cósmico 2D ambientada en Blacktide (1936), con portada panorámica y carátula vertical autónomas basadas en el arte original del juego (`assets/cover-wide.jpg` y `assets/cover-portrait.jpg`).
+- Se conservan las fichas y recursos gráficos anteriores; caché bajo demanda y versiones sincronizadas. GitHub Pages cuenta con un despliegue previo correcto; la última ejecución puede estar pendiente.
+
 ## v41.75 — HOLLOW KINGDOM 404 · 10 de diciembre de 2026
 
 - Nueva ficha de The Gods Beneath the Stone; portada panorámica 1280 × 720 y carátula vertical 1024 × 1536, composiciones editoriales a partir del arte del propio juego (`art/cover.png`, blob `896cd653ded863aab6948d67a4bf7883f5d83d81`). SVG autónomos, sin peticiones externas, con tipografía y encuadres específicos.

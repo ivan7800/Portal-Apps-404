@@ -1,8 +1,8 @@
 window.PORTAL_DATA = {
   "META": {
     "schemaVersion": 2,
-    "release": "v41.75",
-    "updated": "2026-12-10",
+    "release": "v41.76",
+    "updated": "2026-12-11",
     "externalLinksVerifiedAt": null
   },
   "PALETTES": {
@@ -53,6 +53,7 @@ window.PORTAL_DATA = {
     }
   },
   "LANGUAGES": {
+    "THE-DROWNED-LIGHT-404": "JavaScript",
     "HOLLOW-KINGDOM-404": "JavaScript",
     "EVENT-HORIZON-404": "JavaScript",
     "ABYSSAL-SIGNAL-404": "JavaScript",
@@ -2362,6 +2363,25 @@ window.PORTAL_DATA = {
       "platform": "webgl",
       "delivery": "web-app",
       "added": "2026-12-10"
+    },
+    {
+      "name": "THE-DROWNED-LIGHT-404",
+      "short": "Terror cósmico 2D: mantén viva la luz del faro de Blacktide y descubre qué responde desde el océano.",
+      "description": "Blacktide, octubre de 1936. Aventura de terror cósmico 2D con investigación, gestión del faro, mareas, señales Morse, puzles y presencias sobrenaturales. La campaña incluye siete capítulos, cuatro desenlaces y expedientes opcionales. Controles de teclado, mando y táctiles; guardado local y PWA declarada. La aceptación completa en hardware físico sigue pendiente.",
+      "category": "Juego / Terror cósmico 2D",
+      "saga": "Universo 404",
+      "icon": "◈",
+      "featured": true,
+      "screenshot": "assets/screenshots/THE-DROWNED-LIGHT-404-cinematic.svg",
+      "poster": "assets/screenshots/THE-DROWNED-LIGHT-404-poster.svg",
+      "pages": "https://ivan7800.github.io/THE-DROWNED-LIGHT-404/",
+      "github": "https://github.com/ivan7800/THE-DROWNED-LIGHT-404",
+      "status": "catalogued",
+      "availability": "verified",
+      "offline": "declared",
+      "platform": "web",
+      "delivery": "web-app",
+      "added": "2026-12-11"
     }
   ]
 };
