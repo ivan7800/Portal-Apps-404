@@ -1,8 +1,8 @@
 window.PORTAL_DATA = {
   "META": {
     "schemaVersion": 2,
-    "release": "v41.76",
-    "updated": "2026-12-11",
+    "release": "v41.77",
+    "updated": "2026-12-12",
     "externalLinksVerifiedAt": null
   },
   "PALETTES": {
@@ -53,6 +53,7 @@ window.PORTAL_DATA = {
     }
   },
   "LANGUAGES": {
+    "THE-LAST-ECLIPSE-404": "JavaScript",
     "THE-DROWNED-LIGHT-404": "JavaScript",
     "HOLLOW-KINGDOM-404": "JavaScript",
     "EVENT-HORIZON-404": "JavaScript",
@@ -2382,6 +2383,25 @@ window.PORTAL_DATA = {
       "platform": "web",
       "delivery": "web-app",
       "added": "2026-12-11"
+    },
+    {
+      "name": "THE-LAST-ECLIPSE-404",
+      "short": "Aventura gótica en primera persona: 317 años después del último amanecer, sigue al cuervo y descubre qué mantienen cerrado los dioses.",
+      "description": "THE LAST ECLIPSE — The Gods Beyond the Sun. Acompaña a Aldren Voss por diez regiones de fantasía oscura, diez encuentros y cinco desenlaces. Incluye investigación, diario, exploración, español e inglés, WebGL 2, guardado local y PWA declarada. Beta 0.4.0; la publicación web no está verificada y el último flujo de QA y Pages del juego ha fallado. El acceso al repositorio permite consultar las instrucciones de ejecución local.",
+      "category": "Juego / Aventura gótica en primera persona",
+      "saga": "Universo 404",
+      "icon": "☉",
+      "featured": true,
+      "screenshot": "assets/screenshots/THE-LAST-ECLIPSE-404-cinematic.jpg",
+      "poster": "assets/screenshots/THE-LAST-ECLIPSE-404-poster.webp",
+      "pages": "https://github.com/ivan7800/THE-LAST-ECLIPSE-404",
+      "github": "https://github.com/ivan7800/THE-LAST-ECLIPSE-404",
+      "status": "experimental",
+      "availability": "unverified",
+      "offline": "declared",
+      "platform": "webgl",
+      "delivery": "repository",
+      "added": "2026-12-12"
     }
   ]
 };

@@ -1,3 +1,8 @@
+## v41.77 — THE LAST ECLIPSE 404 · 12 de diciembre de 2026
+
+- Nueva ficha de aventura gótica en primera persona. Portada panorámica 1600 × 900 y carátula vertical 1024 × 1536, copias locales del arte original del juego (`art/portada.jpg` y `art/cover.webp`), sin recortes ni pérdida de calidad.
+- Se preservan todas las fichas y carátulas anteriores. Versión y caché sincronizadas; 163 aplicaciones previstas. Enlace al repositorio mientras Pages no esté verificado.
+
 ## v41.76 — THE DROWNED LIGHT 404 · 11 de diciembre de 2026
 
 - Nueva ficha de terror cósmico 2D ambientada en Blacktide (1936), con portada panorámica y carátula vertical autónomas basadas en el arte original del juego (`assets/cover-wide.jpg` y `assets/cover-portrait.jpg`).
