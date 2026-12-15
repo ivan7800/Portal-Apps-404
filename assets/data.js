@@ -1,8 +1,8 @@
 window.PORTAL_DATA = {
   "META": {
     "schemaVersion": 2,
-    "release": "v41.77",
-    "updated": "2026-12-12",
+    "release": "v41.78",
+    "updated": "2026-12-15",
     "externalLinksVerifiedAt": null
   },
   "PALETTES": {
@@ -53,6 +53,7 @@ window.PORTAL_DATA = {
     }
   },
   "LANGUAGES": {
+    "NIGHT-PATROL-404": "JavaScript",
     "THE-LAST-ECLIPSE-404": "JavaScript",
     "THE-DROWNED-LIGHT-404": "JavaScript",
     "HOLLOW-KINGDOM-404": "JavaScript",
@@ -2402,6 +2403,25 @@ window.PORTAL_DATA = {
       "platform": "webgl",
       "delivery": "repository",
       "added": "2026-12-12"
+    },
+    {
+      "name": "NIGHT-PATROL-404",
+      "short": "Patrulla nocturna en Blackwood County, 1987: investiga sucesos imposibles entre lluvia, niebla y carreteras solitarias.",
+      "description": "NIGHT PATROL — 404 es una aventura de terror cósmico rural en primera persona con estética retro 2.5D Pixel Luxe. La edición web nativa incluye catorce noches de patrulla, siete casos conectados, testigos, anomalías, seis interiores y cinco condiciones de desenlace. Conducción, investigación, diario, radio, audio sintetizado y PWA declarada. Candidata 0.9, sin certificación GOLD ni aceptación física completa.",
+      "category": "Juego / Terror cósmico y patrulla nocturna",
+      "saga": "Universo 404",
+      "icon": "◈",
+      "featured": true,
+      "screenshot": "assets/screenshots/NIGHT-PATROL-404-cinematic.svg",
+      "poster": "assets/screenshots/NIGHT-PATROL-404-poster.svg",
+      "pages": "https://ivan7800.github.io/NIGHT-PATROL-404/",
+      "github": "https://github.com/ivan7800/NIGHT-PATROL-404",
+      "status": "experimental",
+      "availability": "verified",
+      "offline": "declared",
+      "platform": "webgl",
+      "delivery": "web-app",
+      "added": "2026-12-15"
     }
   ]
 };

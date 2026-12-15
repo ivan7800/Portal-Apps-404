@@ -1,3 +1,8 @@
+## v41.78 — NIGHT PATROL 404 · 15 de diciembre de 2026
+
+- Nueva ficha de la edición web de terror rural y cósmico, Blackwood County, 1987. Dos ilustraciones vectoriales originales para el portal: panorámica 1280 × 720 y carátula 1024 × 1536, no capturas del juego.
+- 164 aplicaciones previstas; fichas y recursos gráficos anteriores intactos, caché bajo demanda y versiones sincronizadas. La aceptación física y GOLD del juego no se certifican.
+
 ## v41.77 — THE LAST ECLIPSE 404 · 12 de diciembre de 2026
 
 - Nueva ficha de aventura gótica en primera persona. Portada panorámica 1600 × 900 y carátula vertical 1024 × 1536, copias locales del arte original del juego (`art/portada.jpg` y `art/cover.webp`), sin recortes ni pérdida de calidad.
