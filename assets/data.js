@@ -1,8 +1,8 @@
 window.PORTAL_DATA = {
   "META": {
     "schemaVersion": 2,
-    "release": "v41.78",
-    "updated": "2026-12-15",
+    "release": "v41.79",
+    "updated": "2026-12-18",
     "externalLinksVerifiedAt": null
   },
   "PALETTES": {
@@ -53,6 +53,7 @@ window.PORTAL_DATA = {
     }
   },
   "LANGUAGES": {
+    "LA-GARRIGA-404": "JavaScript",
     "NIGHT-PATROL-404": "JavaScript",
     "THE-LAST-ECLIPSE-404": "JavaScript",
     "THE-DROWNED-LIGHT-404": "JavaScript",
@@ -2422,6 +2423,25 @@ window.PORTAL_DATA = {
       "platform": "webgl",
       "delivery": "web-app",
       "added": "2026-12-15"
+    },
+    {
+      "name": "LA-GARRIGA-404",
+      "short": "Mundo abierto urbano en La Garriga: conduce, explora el callejero inspirado en cartografía real y vive misiones entre tráfico, policía y peatones.",
+      "description": "LA GARRIGA VICE — 404 · RC4.0 Urban Life (Controls Preview). Juego 3D de mundo abierto ambientado en La Garriga, Barcelona. Ofrece conducción y coches originales, cámara de cabina, garaje, personalización, tráfico, peatones, policía y misiones, con datos de calles procedentes de OpenStreetMap. Edificios y lugares son interpretaciones virtuales; interiores y vida urbana están en desarrollo. Funciona en la web mediante WebGL y dispone de controles de teclado, táctiles y mando. La RC4.0 es una preview y no cuenta con certificación GOLD ni aceptación completa en dispositivos físicos.",
+      "category": "Juego / Mundo abierto urbano 3D",
+      "saga": "Universo 404",
+      "icon": "🚘",
+      "featured": true,
+      "screenshot": "assets/screenshots/LA-GARRIGA-404-cinematic.svg",
+      "poster": "assets/screenshots/LA-GARRIGA-404-poster.svg",
+      "pages": "https://ivan7800.github.io/La-Garriga-404/",
+      "github": "https://github.com/ivan7800/La-Garriga-404",
+      "status": "catalogued",
+      "availability": "verified",
+      "offline": "not-declared",
+      "platform": "webgl",
+      "delivery": "web-app",
+      "added": "2026-12-18"
     }
   ]
 };

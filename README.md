@@ -1,3 +1,9 @@
+## v41.79 — LA GARRIGA VICE 404 · 18 de diciembre de 2026
+
+- Nueva ficha del mundo abierto urbano RC4.0 con callejero OpenStreetMap, conducción, garaje, tráfico y actividades en progreso.
+- Nueva portada 1280 × 720 y carátula 1024 × 1536 en SVG de arte conceptual original, sin utilizar capturas del juego como si fuesen arte terminado.
+- Preservadas todas las portadas, carátulas y fichas anteriores (se comprueban hashes de Git antes de fusionar). Caché PWA y versiones sincronizadas. No se afirma GOLD ni equivalencia visual con el juego.
+
 ## v41.78 — NIGHT PATROL 404 · 15 de diciembre de 2026
 
 - Nueva ficha de la edición web de terror rural y cósmico, Blackwood County, 1987. Dos ilustraciones vectoriales originales para el portal: panorámica 1280 × 720 y carátula 1024 × 1536, no capturas del juego.
