@@ -1,3 +1,9 @@
+## v41.81 — ARCADE WORLD 404 · 27 de diciembre de 2026
+
+- Nueva ficha de salón recreativo virtual 3D con entrada a videojuegos, catálogo y distintas salas. Enlaces al juego publicado y al repositorio.
+- Portada horizontal cinematográfica 1280 × 720 y carátula vertical 1024 × 1536 originales en SVG autónomo. Arte conceptual, no captura del juego.
+- Se preservan las 176 carátulas e imágenes previas. Versionado de PWA y aplicación sincronizado. El proyecto sigue en fase de desarrollo, no GOLD.
+
 ## v41.80 — THE LAST SIGNAL 404 · 27 de diciembre de 2026
 
 - Nueva ficha Alpha 0.5 y dos ilustraciones vectoriales provisionales; se conservan las imágenes anteriores.
