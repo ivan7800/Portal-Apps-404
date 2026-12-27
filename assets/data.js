@@ -1,7 +1,7 @@
 window.PORTAL_DATA = {
   "META": {
     "schemaVersion": 2,
-    "release": "v41.80",
+    "release": "v41.81",
     "updated": "2026-12-27",
     "externalLinksVerifiedAt": null
   },
@@ -53,6 +53,7 @@ window.PORTAL_DATA = {
     }
   },
   "LANGUAGES": {
+    "ARCADE-WORLD-404": "JavaScript",
     "THE-LAST-SIGNAL-404": "TypeScript",
     "LA-GARRIGA-404": "JavaScript",
     "NIGHT-PATROL-404": "JavaScript",
@@ -2458,6 +2459,25 @@ window.PORTAL_DATA = {
       "github": "https://github.com/ivan7800/THE-LAST-SIGNAL-404",
       "status": "experimental",
       "availability": "unverified",
+      "offline": "not-declared",
+      "platform": "webgl",
+      "delivery": "web-app",
+      "added": "2026-12-27"
+    },
+    {
+      "name": "ARCADE-WORLD-404",
+      "short": "Un salón recreativo virtual 3D: recorre distintas salas, descubre máquinas arcade y accede a tus videojuegos desde un mismo mundo.",
+      "description": "ARCADE WORLD — 404 es un salón recreativo virtual para navegador, construido con una escena 3D y un catálogo integrado de juegos. Permite explorar con teclado y ratón, utilizar entrada táctil y controles básicos de mando, buscar máquinas y abrir juegos compatibles. Incluye distintos ambientes, favoritos, ajustes e integración PWA. El catálogo incluye enlaces externos cuya disponibilidad y compatibilidad no están totalmente verificadas. Proyecto en desarrollo; sin certificación GOLD ni pruebas completas con hardware físico.",
+      "category": "Juego / Salón recreativo virtual 3D",
+      "saga": "Universo 404",
+      "icon": "🕹️",
+      "featured": true,
+      "screenshot": "assets/screenshots/ARCADE-WORLD-404-cinematic.svg",
+      "poster": "assets/screenshots/ARCADE-WORLD-404-poster.svg",
+      "pages": "https://ivan7800.github.io/ARCADE-WORLD-404/",
+      "github": "https://github.com/ivan7800/ARCADE-WORLD-404",
+      "status": "experimental",
+      "availability": "verified",
       "offline": "not-declared",
       "platform": "webgl",
       "delivery": "web-app",
