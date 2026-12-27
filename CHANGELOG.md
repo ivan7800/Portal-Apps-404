@@ -1,3 +1,7 @@
+## v41.80 — THE LAST SIGNAL 404 · 27 de diciembre de 2026
+
+- Nueva ficha Alpha 0.5 y dos ilustraciones vectoriales provisionales; se conservan las imágenes anteriores.
+
 ## v41.79 — LA GARRIGA VICE 404 · 18 de diciembre de 2026
 
 - Nueva ficha del mundo abierto urbano RC4.0 con callejero OpenStreetMap, conducción, garaje, tráfico y actividades en progreso.

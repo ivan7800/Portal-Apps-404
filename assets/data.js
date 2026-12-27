@@ -1,8 +1,8 @@
 window.PORTAL_DATA = {
   "META": {
     "schemaVersion": 2,
-    "release": "v41.79",
-    "updated": "2026-12-18",
+    "release": "v41.80",
+    "updated": "2026-12-27",
     "externalLinksVerifiedAt": null
   },
   "PALETTES": {
@@ -53,6 +53,7 @@ window.PORTAL_DATA = {
     }
   },
   "LANGUAGES": {
+    "THE-LAST-SIGNAL-404": "TypeScript",
     "LA-GARRIGA-404": "JavaScript",
     "NIGHT-PATROL-404": "JavaScript",
     "THE-LAST-ECLIPSE-404": "JavaScript",
@@ -2442,6 +2443,25 @@ window.PORTAL_DATA = {
       "platform": "webgl",
       "delivery": "web-app",
       "added": "2026-12-18"
+    },
+    {
+      "name": "THE-LAST-SIGNAL-404",
+      "short": "Terror psicológico en primera persona: investiga la voz de las tres y diecisiete.",
+      "description": "Alpha 0.5 — El último abonado. Aventura de terror en español con once zonas, investigaciones, puzles, guardado local y tres desenlaces con variantes. Duración objetivo de 90 minutos, aún no medida con jugadores. WebGL 2, teclado, táctil y mando; pruebas físicas pendientes.",
+      "category": "Juego / Terror psicológico",
+      "saga": "Universo 404",
+      "icon": "◉",
+      "featured": true,
+      "screenshot": "assets/screenshots/THE-LAST-SIGNAL-404-cinematic.svg",
+      "poster": "assets/screenshots/THE-LAST-SIGNAL-404-poster.svg",
+      "pages": "https://ivan7800.github.io/THE-LAST-SIGNAL-404/",
+      "github": "https://github.com/ivan7800/THE-LAST-SIGNAL-404",
+      "status": "experimental",
+      "availability": "unverified",
+      "offline": "not-declared",
+      "platform": "webgl",
+      "delivery": "web-app",
+      "added": "2026-12-27"
     }
   ]
 };
